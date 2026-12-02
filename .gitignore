@@ -1,0 +1,9 @@
+dist/
+tests/bin/
+*.dll
+*.exe
+*.pdb
+*.zip
+*.log
+*.user
+.vs/
